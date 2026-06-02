@@ -1,0 +1,285 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    background-image: url(Websitehomepage.png);
+    background-size: cover;
+    background-position: center;
+   
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    color: white;
+    
+}
+
+#logo{
+   align-items: center;
+}
+
+.img{
+    width: 100px;
+    height: 30px;
+    
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    padding: 10px;
+}
+nav a:hover{
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+}
+
+.nav-buttons{
+    margin-left: auto;
+}
+
+.card{
+    background-color: rgb(0, 0, 0, 0.7);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    float: right;
+    align-items: center;
+     overflow: hidden;
+     color: brown;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+footer{
+    clear: both;
+    text-align: center;
+    padding: 50px;
+    
+}
+
+button{
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    margin: 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    font-style: oblique;
+    flex-direction: right;
+}
+
+.card img{
+  object-fit: cover;
+  
+}
+
+p{
+    font-size: 16px;
+    color: white;
+    
+}
+
+.zoom-img:hover{
+    transform: scale(1.04);
+    transition: transform 0.3s ease;
+
+}
+
+a:hover{
+    color: rgb(11, 150, 189) ;
+}
+
+a:visited{
+    color: rgb(16, 158, 127);
+}
+
+a:active{
+    color: royalblue;
+    
+}
+
+.carousel {
+    width: 100%;
+    overflow-x: auto;
+    margin: 3em auto;
+    display: flex;
+    gap: 1em;
+    scroll-behavior: smooth;
+    anchor-name: --carousel;
+    scroll-snap-type: x mandatory;
+    scroll-marker-group: after;
+    
+}
+
+.carousel::scroll-marker-group {
+    display: flex;
+    justify-content: center;
+    gap: 0.5em;
+
+}
+
+.card2::scroll-marker {
+    content: '';
+    height: 1em;
+    width: 1em;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.card2::scroll-marker:target-current {
+    background-color: teal;
+}
+
+.carousel::-webkit-scrollbar {
+    
+    justify-content: center;
+    gap: 0.5em;
+}
+
+.carousel::scroll-button(right), .carousel::scroll-button(left){
+   content: '>' ;
+   border: none;
+   background-color: var(--brand-color);
+   font-family: sans-serif;
+   font-size: 3rem;
+   color: white;
+   height: 60px;
+   width: 60px;
+   border-radius: 50%;
+   padding-bottom: 0.1em;
+   cursor: pointer;
+   position: fixed;
+   position-anchor: --carousel;
+   position-area:right center; 
+   translate: -50%;
+}
+
+.carousel::scroll-button(left){
+   content: '<';
+    position-area: left center;
+    translate: 50%;
+
+}
+
+.carousel::scroll-button(right):disabled, .carousel::scroll-button(left):disabled{
+    opacity: 0.5;
+    cursor: auto;
+}
+
+
+.card2 {
+    scroll-snap-align: start;
+    flex:10 0 20em;
+    height: 15em;
+    background-color: rgb(0, 0, 0, 0.7);
+    padding: 1em;
+    border-radius: 0.5em;
+    text-align: center;
+    align-content: center;
+    justify-content: center;
+  
+   
+}
+
+.card2 img{
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+h5{
+  font-family: fantasy;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+  color: blanchedalmond;
+
+}
+p1{
+    text-align: center;
+    font-family: cursive;
+    color: blanchedalmond;
+    
+}
+h1{
+    color: bisque;
+    text-shadow: 5px 5px 5px black;
+    font-style: italic;
+    font-family: monospace;
+}
+
+.contact-section {
+    max-width: 700px;
+    margin: 80px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.contact-section p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #c0a080;
+    box-shadow: 0 0 10px rgba(192,160,128,0.3);
+}
+
+.contact-form button {
+    background: #000;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #c0a080;
+}
+
